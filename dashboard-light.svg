@@ -122,9 +122,9 @@
 </g>
 <rect x="0" y="316" width="506" height="232" rx="26" fill="#f5f5f8" />
 <circle cx="120" cy="432" r="89" stroke-width="20" fill="none" stroke="#c10c45" opacity=".15"/>
-<circle cx="120" cy="432" r="89" stroke-width="20" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="36.986301369863014 100" stroke-linecap="round" transform="rotate(-90 120 432)"/>
+<circle cx="120" cy="432" r="89" stroke-width="20" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="37.26027397260274 100" stroke-linecap="round" transform="rotate(-90 120 432)"/>
 <text x="242" y="358" font-size="16" fill="#555964" font-weight="500" text-anchor="start" letter-spacing="0">Active days</text>
-<text x="242" y="386" font-size="25" fill="#c10c45" font-weight="650" text-anchor="start" letter-spacing="-0.6">135 of 365</text>
+<text x="242" y="386" font-size="25" fill="#c10c45" font-weight="650" text-anchor="start" letter-spacing="-0.6">136 of 365</text>
 <circle cx="120" cy="432" r="66" stroke-width="20" fill="none" stroke="#397400" opacity=".15"/>
 <circle cx="120" cy="432" r="66" stroke-width="20" fill="none" stroke="#81c71d" pathLength="100" stroke-dasharray="85.71428571428571 100" stroke-linecap="round" transform="rotate(-90 120 432)"/>
 <text x="242" y="424" font-size="16" fill="#555964" font-weight="500" text-anchor="start" letter-spacing="0">Current streak</text>
@@ -136,7 +136,7 @@
 <rect x="522" y="316" width="438" height="232" rx="26" fill="#f5f5f8" />
 <text x="546" y="355" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Contributions</text>
 <text x="936" y="353" font-size="16" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">365 days</text>
-<text x="544" y="422" font-size="62" fill="#17181d" font-weight="680" text-anchor="start" letter-spacing="-2">809</text>
+<text x="544" y="422" font-size="62" fill="#17181d" font-weight="680" text-anchor="start" letter-spacing="-2">810</text>
 <rect x="729" y="410.33" width="5" height="13.67" rx="2.5" fill="#368bf6" />
 <rect x="736" y="399.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
 <rect x="743" y="389.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
@@ -164,9 +164,9 @@
 <rect x="897" y="399.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
 <rect x="904" y="399.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
 <rect x="911" y="410.33" width="5" height="13.67" rx="2.5" fill="#368bf6" />
-<rect x="918" y="399.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
-<rect x="925" y="373.0" width="5" height="51.0" rx="2.5" fill="#368bf6" />
-<rect x="932" y="394.33" width="5" height="29.67" rx="2.5" fill="#368bf6" />
+<rect x="918" y="397.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
+<rect x="925" y="375.67" width="5" height="48.33" rx="2.5" fill="#368bf6" />
+<rect x="932" y="391.67" width="5" height="32.33" rx="2.5" fill="#368bf6" />
 <text x="936" y="447" font-size="14" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">Last 30 days</text>
 <text x="546" y="497" font-size="31" fill="#17181d" font-weight="630" text-anchor="start" letter-spacing="0">19</text>
 <text x="546" y="523" font-size="16" fill="#555964" font-weight="400" text-anchor="start" letter-spacing="0">Public repos</text>
@@ -289,7 +289,7 @@
 <rect x="281.75" y="650.0" width="14" height="14" rx="3.5" fill="#65a6ef" />
 <rect x="281.75" y="667.25" width="14" height="14" rx="3.5" fill="#dde3ec" />
 <rect x="281.75" y="684.5" width="14" height="14" rx="3.5" fill="#accff8" />
-<rect x="281.75" y="701.75" width="14" height="14" rx="3.5" fill="#dde3ec" />
+<rect x="281.75" y="701.75" width="14" height="14" rx="3.5" fill="#accff8" />
 <rect x="281.75" y="719.0" width="14" height="14" rx="3.5" fill="#65a6ef" />
 <rect x="281.75" y="736.25" width="14" height="14" rx="3.5" fill="#65a6ef" />
 <rect x="281.75" y="753.5" width="14" height="14" rx="3.5" fill="#dde3ec" />
@@ -340,8 +340,8 @@
 <rect x="402.5" y="650.0" width="14" height="14" rx="3.5" fill="#dde3ec" />
 <rect x="402.5" y="667.25" width="14" height="14" rx="3.5" fill="#65a6ef" />
 <rect x="402.5" y="684.5" width="14" height="14" rx="3.5" fill="#00469c" />
-<rect x="402.5" y="701.75" width="14" height="14" rx="3.5" fill="#accff8" />
-<rect x="402.5" y="719.0" width="14" height="14" rx="3.5" fill="#00469c" />
+<rect x="402.5" y="701.75" width="14" height="14" rx="3.5" fill="#65a6ef" />
+<rect x="402.5" y="719.0" width="14" height="14" rx="3.5" fill="#237be1" />
 <rect x="402.5" y="736.25" width="14" height="14" rx="3.5" fill="#dde3ec" />
 <rect x="402.5" y="753.5" width="14" height="14" rx="3.5" fill="#dde3ec" />
 <rect x="419.75" y="650.0" width="14" height="14" rx="3.5" fill="#00469c" />
@@ -486,12 +486,12 @@
 <rect x="747.5" y="684.5" width="14" height="14" rx="3.5" fill="#accff8" />
 <rect x="747.5" y="701.75" width="14" height="14" rx="3.5" fill="#accff8" />
 <rect x="747.5" y="719.0" width="14" height="14" rx="3.5" fill="#00469c" />
-<rect x="747.5" y="736.25" width="14" height="14" rx="3.5" fill="#65a6ef" />
+<rect x="747.5" y="736.25" width="14" height="14" rx="3.5" fill="#accff8" />
 <rect x="747.5" y="753.5" width="14" height="14" rx="3.5" fill="#237be1" />
 <rect x="764.75" y="650.0" width="14" height="14" rx="3.5" fill="#accff8" />
 <rect x="764.75" y="667.25" width="14" height="14" rx="3.5" fill="#00469c" />
 <rect x="764.75" y="684.5" width="14" height="14" rx="3.5" fill="#65a6ef" />
-<rect x="764.75" y="701.75" width="14" height="14" rx="3.5" fill="#237be1" />
+<rect x="764.75" y="701.75" width="14" height="14" rx="3.5" fill="#65a6ef" />
 <rect x="764.75" y="719.0" width="14" height="14" rx="3.5" fill="#dde3ec" />
 <rect x="764.75" y="736.25" width="14" height="14" rx="3.5" fill="#00469c" />
 <rect x="764.75" y="753.5" width="14" height="14" rx="3.5" fill="#237be1" />
