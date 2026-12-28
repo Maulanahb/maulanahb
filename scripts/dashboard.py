@@ -83,87 +83,151 @@ def render(data, today):
     current,best = streaks(counts)
     active = sum(n>0 for n in counts)
     prs,merged,opened = [data[k]['issueCount'] for k in ('prs','merged','opened')]
-    white,dim,rail = '#f5f5f7','#b2b3bb','#303036'
-    pink,green,blue = '#ff476d','#b1f745','#54d9ff'
-    def draw(mobile):
-        width,height = (420,830) if mobile else (900,650)
-        svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">',
-               '<title>GitHub activity · Maulana Ahmad Bukhori</title>',
-               '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>']
-        def rect(x,y,w,h,color,r=0):
-            svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{color}"/>')
-        def label(x,y,s,size=16,color=dim,weight=400,anchor='start',tracking=0):
-            svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}" letter-spacing="{tracking}">{escape(str(s))}</text>')
-        def ring(cx,cy,r,w,color,amount,background):
-            base=f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke-width="{w}" fill="none"'
-            svg.append(f'{base} stroke="{background}"/>')
-            if amount:
-                svg.append(f'{base} stroke="{color}" pathLength="100" stroke-dasharray="{amount*100} 100" stroke-linecap="round" transform="rotate(-90 {cx} {cy})"/>')
-        m=22 if mobile else 40
-        rect(0,0,width,height,'#101012',28)
-        label(m,48 if mobile else 54,'Activity',27 if mobile else 32,white,650,tracking=-1)
-        label(width-m,46 if mobile else 51,today.strftime('%d %b %Y'),16,dim,400,'end')
-        cx,cy=(103,170) if mobile else (148,198)
-        for i,(value,limit,color,bg) in enumerate([(active,365,pink,'#451524'),(current,best,green,'#263919'),(merged,prs,blue,'#103641')]):
-            ring(cx,cy,(73-i*19) if mobile else (98-i*26),16 if mobile else 22,color,value/limit if limit else 0,bg)
-        x=208 if mobile else 304
-        for i,(title,value,color) in enumerate([
-            ('Active days',f'{active} of 365',pink),
-            ('Current streak',f'{current} days · best {best}',green),
-            ('Public PRs merged',f'{merged} of {prs}',blue)]):
-            y=(101+i*64) if mobile else (111+i*75)
-            label(x,y,title,16 if mobile else 18,white,500)
-            label(x,y+(27 if mobile else 32),value,22 if mobile else 28,color,600,tracking=-0.6)
-        if mobile:
-            label(m,302,f'{sum(counts):,}',40,white,650,tracking=-1.5)
-            label(m,326,'Contributions',16)
-            label(194,302,len(repos),34,white,600)
-            label(194,326,'Public repos',16)
-            label(328,302,opened,34,white,600)
-            label(328,326,'Open PRs',16)
-        else:
-            rect(581,101,1,190,rail)
-            label(628,162,f'{sum(counts):,}',72,white,650,tracking=-3)
-            label(630,193,'Contributions this year' if dates[0].year==today.year else 'Contributions in 365 days',18)
-            label(630,257,len(repos),34,white,600)
-            label(764,257,opened,34,white,600)
-            label(630,284,'Public repos',17)
-            label(764,284,'Open PRs',17)
-        palette=['#28292e','#164365','#1674b4','#32b3f4','#83e4ff']
-        offset = dates[0].weekday()
-        for i,(d,n) in enumerate(zip(dates,counts)):
-            col,row=divmod(i+offset,7)
-            half=col//27 if mobile else 0
-            step=14 if mobile else 15.5
-            x=m+(col%27 if mobile else col)*step
-            y=(388+half*143 if mobile else 365)
-            if d.day<=7 and row==0 and col<51 and (not mobile or col%27<25):
-                label(x,y-13,d.strftime('%b'),14 if mobile else 15)
-            size=11.5 if mobile else 13
-            rect(x,y+row*step,size,size,palette[sum(n>=k for k in [1,3,6,10])],3.5)
-        y=677 if mobile else 524
-        label(m,y,'Languages',23 if mobile else 26,white,600,tracking=-0.6)
-        label(width-m,y-1,'By code size',15,dim,400,'end')
-        colors=['#58acff','#62dfcf','#ffcf58','#ff846c','#ec79ac','#999ba6']
-        x=m
-        for i,(language,size) in enumerate(top):
-            w=(width-2*m)*size/total
-            rect(round(x,2),y+20,round(max(0.2,w-2),2),12,colors[i],3)
-            x+=w
-            cols=2 if mobile else 3
-            lx=m+(i%cols)*(197 if mobile else 283)
-            ly=y+65+(i//cols)*32
-            rect(lx,ly-11,10,10,colors[i],5)
-            label(lx+18,ly,language,16 if mobile else 18,white,500)
-            label(lx+(178 if mobile else 252),ly,f'{size/total:.1%}',16 if mobile else 18,dim,400,'end')
-        return '\n'.join(svg+['</svg>',''])
-    desktop,mobile=draw(False),draw(True)
-    alt = f'{sum(counts)} contributions in 365 days, {active} active days, current streak {current} days, best {best} days, {prs} public PRs ({merged} merged, {opened} open), {len(repos)} public repos. '
+    recent = [r for r in own if not r['isArchived'] and r['pushedAt']][:3]
+    pulls = data['prs']['nodes'][:3]
+    def draw(phone,light):
+        W,H=(420,1856) if phone else (960,1160)
+        ink,dim,bg,line=('#17181d','#555964','#f5f5f8','#dedee5') if light else ('#fafafe','#b6b8c3','#151519','#2b2b32')
+        a=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
+           '<title>Maulana Ahmad Bukhori · GitHub</title>',
+           '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>']
+        add=a.append
+        def box(x,y,w,h,c=bg,r=26,attrs=''):
+            add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}" {attrs}/>')
+        def text(x,y,s,size=17,color=dim,weight=400,anchor='start',spacing=0):
+            add(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}" letter-spacing="{spacing}">{escape(str(s))}</text>')
+        def title(x,y,s):
+            text(x,y,s,23,ink,650,'start',-.7)
+        def grad(name,colors,vertical=False):
+            add(f'<linearGradient id="{name}" x2="{0 if vertical else 1}" y2="{1 if vertical else 0}">')
+            for j,c in enumerate(colors):
+                add(f'<stop offset="{j/(len(colors)-1):.3f}" stop-color="{c}"/>')
+            add('</linearGradient>')
+        dock='PHP Laravel TypeScript JavaScript React TailwindCSS Dart Bash Git GithubActions AWS Cloudflare'.split()
+        add('<defs>')
+        for n in dock:
+            raw=(ROOT/'icons'/(n+'.svg')).read_text(encoding='utf8')
+            raw=raw[raw.index('<svg'):].split('>',1)[1].split('</svg>')[0]
+            import re
+            for ident in set(re.findall(r'id="([^"]+)"',raw)):
+                raw=raw.replace(f'id="{ident}"',f'id="{n}-{ident}"').replace(f'#{ident})',f'#{n}-{ident})').replace(f'href="#{ident}"',f'href="#{n}-{ident}"')
+            add(f'<symbol id="mark{n}" viewBox="0 0 256 256" fill="none">{raw}</symbol>')
+        grad('sky',['#eef1ff','#e7eaff','#b5dffa'] if light else ['#080910','#10132b','#23357b'])
+        grad('silk',['#66dcff','#4476ff','#9e67fd','#ff77b0','#ffb760'])
+        grad('fold',['#101762','#3955ff','#87d9ff','#ffc2ed','#ff6477'])
+        grad('edge',['#c3ebff','#719fff','#efc4ff','#fff1d6'])
+        grad('glass',['#ffffff','#cbd3ff'],True)
+        add(f'<clipPath id="banner"><rect width="{W}" height="300" rx="28"/></clipPath></defs>')
+        def icon(n,x,y,size):
+            add(f'<use href="#mark{n}" x="{x}" y="{y}" width="{size}" height="{size}"/>')
+        add('<g clip-path="url(#banner)">')
+        box(0,0,W,300,'url(#sky)',0)
+        add('<g transform="translate(-214 154) scale(.68 .52)">' if phone else '<g>')
+        add('<path d="M100 345 C540 324 560 233 651 83 S833 -16 1020 99 V370Z" fill="url(#silk)"/>')
+        add('<path d="M185 345 C520 258 589 274 740 83 S945 -32 1030 -9 V380Z" fill="url(#fold)"/>')
+        add('<path d="M354 350 C642 171 695 327 887 52 Q957 -49 1050 34 V370Z" fill="url(#silk)"/>')
+        for i in range(32):
+            t=i/31
+            add(f'<path d="M{266+210*t:.1f} 325 C{530+120*t:.1f} {210-155*t:.1f} {712+75*t:.1f} {391-97*t:.1f} 1020 {16+150*t:.1f}" fill="none" stroke="url(#edge)" opacity="{.08+.43*t**5:.3f}" stroke-width="1.4"/>')
+        add('</g>')
+        if phone:
+            box(0,0,420,300,'#fff' if light else '#09091a',0,'opacity=".25"')
+        x=24 if phone else 40
+        text(x,51 if phone else 60,'Halo, aku',19 if phone else 23,ink,500)
+        text(x,94 if phone else 121,'Maulana Ahmad Bukhori',32 if phone else 49,ink,700,'start',-1.55 if phone else -2)
+        text(x,129 if phone else 164,'Full-stack developer  /  Malang, Indonesia',16 if phone else 20,ink,400)
+        box(20 if phone else 40,158 if phone else 201,380 if phone else 880,124 if phone else 81,'url(#glass)',24,'fill-opacity=".6" stroke="#fff" stroke-opacity=".75"' if light else 'fill-opacity=".19" stroke="#fff" stroke-opacity=".42"')
+        for j,n in enumerate(dock):
+            icon(n,37+(j%6)*60 if phone else 58+j*72,169+(j//6)*56 if phone else 215,46 if phone else 53)
+        add('</g>')
+        box(0,316,420 if phone else 506,232)
+        cx,cy=(104 if phone else 120),432
+        for i,(label,num,den,accent,deep) in enumerate([
+            ('Active days',active,365,'#ff436c','#c10c45'),
+            ('Current streak',current,best,'#bbf747','#397400'),
+            ('Public PRs merged',merged,prs,'#52dcff','#006bb5')]):
+            r=(76-i*20) if phone else (89-i*23)
+            base=f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke-width="{17 if phone else 20}" fill="none"'
+            add(base+f' stroke="{deep if light else accent}" opacity=".15"/>')
+            if den and num:
+                add(base+f' stroke="{accent if not light or i!=1 else "#81c71d"}" pathLength="100" stroke-dasharray="{100*num/den} 100" stroke-linecap="round" transform="rotate(-90 {cx} {cy})"/>')
+            x=203 if phone else 242
+            text(x,358+i*66,label,16,dim,500)
+            v=f'{num} days · best {den}' if i==1 else f'{num} of {den}'
+            text(x,386+i*66,v,21 if phone else 25,deep if light else accent,650,'start',-.6)
+        x,y,w=(0,564,420) if phone else (522,316,438)
+        box(x,y,w,232)
+        title(x+24,y+39,'Contributions')
+        text(x+w-24,y+37,'365 days',16,dim,400,'end')
+        text(x+22,y+106,f'{sum(counts):,}',62,ink,680,'start',-2)
+        for i,v in enumerate(counts[-30:]):
+            h=round(3+56*v/max(1,max(counts[-30:])),2)
+            box(x+w-231+i*7,y+108-h,5,h,'#368bf6' if v else line,2.5)
+        text(x+w-24,y+131,'Last 30 days',14,dim,400,'end')
+        for i,(v,k) in enumerate([(len(repos),'Public repos'),(prs,'Total PRs'),(opened,'Open PRs')]):
+            xx=x+24+i*int((w-40)/3)
+            text(xx,y+181,v,31,ink,630)
+            text(xx,y+207,k,16)
+        y=812 if phone else 564
+        box(0,y,W,347 if phone else 226)
+        title(24,y+39,'Activity')
+        text(W-24,y+38,today.strftime('%d %b %Y'),16,dim,400,'end')
+        palette=['#dde3ec','#accff8','#65a6ef','#237be1','#00469c'] if light else ['#2a2c35','#183c6a','#205fba','#4099fa','#8feaff']
+        for i,(date,n) in enumerate(zip(dates,counts)):
+            col,row=divmod(i+dates[0].weekday(),7)
+            step=14 if phone else 17.25
+            x=23+(col%27 if phone else col)*step
+            yy=y+86+(col//27*134 if phone else 0)
+            if date.day<=7 and row==0 and col<51 and (not phone or col%27<25):
+                text(x,yy-12,date.strftime('%b'),14)
+            s=11.4 if phone else 14
+            box(x,yy+row*step,s,s,palette[sum(n>=k for k in (1,3,6,10))],3.5)
+        y=1175 if phone else 806
+        w=420 if phone else 414
+        box(0,y,w,332 if phone else 354)
+        title(24,y+40,'Languages')
+        text(w-24,y+39,'By code size',15,dim,400,'end')
+        for i,(lang,size) in enumerate(top):
+            yy=y+82+i*(43 if phone else 47)
+            n={'Shell':'Bash','Blade':'Laravel'}.get(lang,lang)
+            if n in dock: icon(n,24,yy-20,29)
+            else: text(25,yy+1,'‹/›',21,dim,700)
+            text(64,yy+1,lang[:14],17,ink,550)
+            box(198,yy-9,103,8,line,4)
+            box(198,yy-9,round(103*size/top[0][1],2),8,['#7289ec','#358bff','#eebd2a','#20c5b1','#fa705c','#96959b'][i],4)
+            text(w-24,yy+1,f'{size/total:.1%}',17,ink,550,'end')
+        x,y,w=(0,1523,420) if phone else (430,806,530)
+        box(x,y,w,333 if phone else 354)
+        for group,items in enumerate((recent,pulls)):
+            yy=y+37+group*(161 if phone else 170)
+            title(x+24,yy,['Recent projects','Pull requests'][group])
+            for i,item in enumerate(items):
+                row=yy+37+37*i
+                if group:
+                    name=item['repository']['nameWithOwner'].split('/')[-1]
+                    name=name[:20]+('…' if len(name)>20 else '')+' #'+str(item['number'])
+                    status=item['state'].lower()
+                    color={'merged':'#9864ed','open':'#28b466','closed':'#f45245'}[status]
+                    path='M5 6 V16 M5 7 Q5 13 15 13 M5 1 a2.5 2.5 0 1 0 .01 0 M5 16 a2.5 2.5 0 1 0 .01 0 M17 10.5 a2.5 2.5 0 1 0 .01 0'
+                else:
+                    name=item['name'][:24]
+                    status=dt.date.fromisoformat(item['pushedAt'][:10]).strftime('%d %b')
+                    color='#409bff'
+                    path='M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12'
+                add(f'<path d="{path}" transform="translate({x+23} {row-16})" fill="none" stroke="{color}" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>')
+                text(x+56,row,name,16 if phone else 18,ink,500)
+                text(x+w-24,row,status,15 if phone else 16,dim,400,'end')
+        return '\n'.join(a+['</svg>',''])
+    images={name:draw(phone,light) for phone,light,name in [(False,False,'dashboard.svg'),(True,False,'mobile.svg'),(False,True,'dashboard-light.svg'),(True,True,'mobile-light.svg')]}
+    alt = f'Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. {sum(counts)} contributions in 365 days, {active} active days, current streak {current} days, best {best} days, {prs} public PRs ({merged} merged, {opened} open), {len(repos)} public repos. '
     alt += ', '.join(f'{k} {v/total:.1%}' for k,v in top)
     lines = [f'<a href="{URL}?tab=overview">','  <picture>',
+        '    <source media="(max-width: 620px) and (prefers-color-scheme: light)" srcset="mobile-light.svg">',
+        '    <source media="(prefers-color-scheme: light) and (min-width: 621px)" srcset="dashboard-light.svg">',
         '    <source media="(max-width: 620px)" srcset="mobile.svg">',
         f'    <img src="dashboard.svg" width="100%" alt="{escape(alt)}">',
         '  </picture>','</a>', '',
+        '[Portfolio ↗](https://www.maulanaportofolio.web.id/) &nbsp; · &nbsp; [Repositories ↗](https://github.com/Maulanahb?tab=repositories) &nbsp; · &nbsp; [Pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3AMaulanahb+is%3Apublic)', '',
         '<details><summary>Statistik dan metode perhitungan</summary>', '',
         f'Diperbarui {today} UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.', '',
         f'- {sum(counts)} kontribusi dalam {active} hari aktif',
@@ -171,25 +235,26 @@ def render(data, today):
         f'- {prs} PR publik · {merged} merged · {opened} open · {prs-merged-opened} closed tanpa merge',
         f'- {len(repos)} repo publik',
         '- '+', '.join(f'{k} {v/total:.1%}' for k,v in top),
-        '', '</details>', '', '### Recent work','', 'Repository | Bahasa utama | Last push (UTC)','--- | --- | ---']
+        '', '</details>', '', '<details><summary>Recent projects & pull requests</summary>', '', '### Recent work','', 'Repository | Bahasa utama | Last push (UTC)','--- | --- | ---']
     for r in [r for r in own if not r['isArchived'] and r['pushedAt']][:3]:
         lang = (r['primaryLanguage'] or {}).get('name','—')
         lines.append(f"[{r['name']}]({r['url']}) | {lang} | {r['pushedAt'][:10]}")
     lines.extend(['','### Latest pull requests',''])
     for p in data['prs']['nodes'][:3]:
         lines.append(f"- [{p['repository']['nameWithOwner']}#{p['number']}]({p['url']}) · {p['state'].lower()}")
-    return desktop,mobile,'\n'.join(lines)
+    lines.extend(['','</details>'])
+    return images,'\n'.join(lines)
 
 def update(data, today):
-    svg,mobile,block = render(data,today)
+    images,block = render(data,today)
     path = ROOT/'README.md'
     start,end = '<!-- dashboard:start -->','<!-- dashboard:end -->'
     old = path.read_text(encoding='utf-8-sig')
     if old.count(start)!=1 or old.count(end)!=1 or old.index(start)>old.index(end):
         raise ValueError('Check README markers')
     new = old.split(start)[0]+start+'\n'+block+'\n'+end+old.split(end)[1]
-    (ROOT/'dashboard.svg').write_bytes(svg.encode())
-    (ROOT/'mobile.svg').write_bytes(mobile.encode())
+    for name,svg in images.items():
+        (ROOT/name).write_bytes(svg.encode())
     path.write_bytes(new.encode())
 
 if __name__=='__main__':
