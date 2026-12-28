@@ -1,35 +1,50 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="identity-dark.png">
-  <img src="identity-light.png" alt="Maulana Ahmad Bukhori — Developer & contributor.">
-</picture>
+# Maulana Ahmad Bukhori
 
-I'm **Maulana Ahmad Bukhori**, a Business Information Systems student at Politeknik Negeri Malang, Indonesia. I work on full-stack applications, experiment with AI-powered development tools, and enjoy contributing to shared codebases.
+Halo, aku Maulana. Aku kuliah Sistem Informasi Bisnis di Politeknik Negeri Malang dan suka membangun aplikasi full-stack.
 
-[Portfolio ↗](https://www.maulanaportofolio.web.id/) &nbsp;&nbsp; [GitHub activity ↗](https://github.com/Maulanahb?tab=overview)
+I build tools for [web accessibility testing](https://github.com/Maulanahb/bloodhound) and [AI agent security](https://github.com/Maulanahb/cukingman-guard). For fun, I make [browser games](https://github.com/Maulanahb/emberfen).
 
-## Building in public.
+[Portfolio ↗](https://www.maulanaportofolio.web.id/) · [Repositories ↗](https://github.com/Maulanahb?tab=repositories) · [Pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3AMaulanahb+is%3Apublic)
 
+<!-- dashboard:start -->
 <a href="https://github.com/Maulanahb?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="activity-dark.png">
-    <img src="activity-light.png" alt="GitHub activity snapshot: 784 contributions in the last year, 19 public repositories, 92% commits and 8% pull requests.">
+    <source media="(max-width: 620px)" srcset="mobile.svg">
+    <img src="dashboard.svg" width="100%" alt="802 contributions in 365 days, 135 active days, current streak 12 days, best 14 days, 74 public PRs (73 merged, 1 open), 19 public repos. PHP 29.5%, TypeScript 19.5%, JavaScript 18.2%, Dart 13.1%, Blade 11.9%, Other 7.9%">
   </picture>
 </a>
 
-My GitHub is a working record of what I build, break, learn, and improve. I enjoy collaborating through pull requests, iterating on existing code, and making small improvements that add up over time.
+<details><summary>Statistik dan metode perhitungan</summary>
 
-<sub>Activity snapshot · 26 December 2026 · <a href="https://github.com/Maulanahb?tab=overview">View live contribution graph</a></sub>
+Diperbarui 2026-12-28 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.
 
-## My workbench
+- 802 kontribusi dalam 135 hari aktif
+- Streak saat ini 12 hari · Terpanjang 14 hari
+- 74 PR publik · 73 merged · 1 open · 0 closed tanpa merge
+- 19 repo publik
+- PHP 29.5%, TypeScript 19.5%, JavaScript 18.2%, Dart 13.1%, Blade 11.9%, Other 7.9%
 
-**Full-stack** · PHP, Laravel, React, TypeScript, JavaScript, Tailwind CSS  
-**Languages** · Python, Java, Dart, SQL  
-**Developer tools** · Git, GitHub Actions, Shell  
-**Cloud & infrastructure** · AWS, Cloudflare  
-**Currently exploring** · AI agents, application security, web accessibility
+</details>
 
-Outside of coding, I enjoy cycling, hiking, and experimenting with technology just to see what's possible.
+### Recent work
 
-<p align="center">
-  <sub>Always curious. Always building.</sub>
-</p>
+Repository | Bahasa utama | Last push (UTC)
+--- | --- | ---
+[ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP | 2026-12-28
+[bloodhound](https://github.com/Maulanahb/bloodhound) | Shell | 2026-12-27
+[cukingman-guard](https://github.com/Maulanahb/cukingman-guard) | Shell | 2026-12-26
+
+### Latest pull requests
+
+- [Maulanahb/ProjekPertamaBersama#26](https://github.com/Maulanahb/ProjekPertamaBersama/pull/26) · open
+- [Maulanahb/bloodhound#1](https://github.com/Maulanahb/bloodhound/pull/1) · merged
+- [Maulanahb/ProjekPertamaBersama#25](https://github.com/Maulanahb/ProjekPertamaBersama/pull/25) · merged
+<!-- dashboard:end -->
+
+### My workbench
+
+- **Full-stack** · Laravel, React, TypeScript, Tailwind CSS
+- **Tools & cloud** · GitHub Actions, Shell, AWS, Cloudflare
+- **Currently exploring** · AI agents, application security, web accessibility
+
+Kalau lagi jauh dari keyboard, biasanya aku bersepeda atau mendaki.
