@@ -12,15 +12,15 @@ query($login:String!, $from:DateTime!, $to:DateTime!, $after:String) {
     }
     repositories(first:50,after:$after,ownerAffiliations:[OWNER],privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}) {
       totalCount pageInfo { endCursor hasNextPage }
-      nodes { name url isFork isArchived pushedAt primaryLanguage { name }
+      nodes { defaultBranchRef {target {oid}} name url isFork isArchived pushedAt primaryLanguage { name }
         languages(first:100,orderBy:{field:SIZE,direction:DESC}) {
           totalCount edges { size node { name } }
         }
       }
     }
   }
-  prs:search(type:ISSUE,query:"is:pr author:Maulanahb is:public sort:created-desc",first:4) {
-    issueCount nodes { ... on PullRequest { number url state repository { nameWithOwner } } }
+  prs:search(type:ISSUE,query:"is:pr author:Maulanahb is:public sort:created-desc",first:100) {
+    issueCount pageInfo {endCursor hasNextPage} nodes { ... on PullRequest { number url state repository { nameWithOwner } } }
   }
   merged:search(type:ISSUE,query:"is:pr author:Maulanahb is:public is:merged",first:1) { issueCount }
   opened:search(type:ISSUE,query:"is:pr author:Maulanahb is:public is:open",first:1) { issueCount }
@@ -47,6 +47,17 @@ def fetch():
     if len(repos) != page['totalCount'] or len({r['name'] for r in repos}) != len(repos):
         raise ValueError('Repository list changed during refresh')
     page['nodes'] = repos
+    from stack import inventory,api
+    prs=data['prs']
+    cursor=prs['pageInfo']
+    while cursor['hasNextPage']:
+        q=QUERY[QUERY.index('prs:search'):QUERY.index('merged:search')].replace('first:100','first:100,after:$cursor')
+        page=api('graphql',{'query':'query($cursor:String!){'+q+'}','variables':{'cursor':cursor['endCursor']}})['data']['prs']
+        prs['nodes'].extend(page['nodes'])
+        cursor=page['pageInfo']
+    if len({pr['url'] for pr in prs['nodes']})!=prs['issueCount']:
+        raise ValueError('Incomplete public pull request list')
+    inventory(repos,LOGIN)
     return data, now.date()
 from collections import Counter
 from html import escape
@@ -85,6 +96,21 @@ def render(data, today):
     prs,merged,opened = [data[k]['issueCount'] for k in ('prs','merged','opened')]
     recent = [r for r in own if not r['isArchived'] and r['pushedAt']][:3]
     pulls = data['prs']['nodes'][:3]
+    from stack import detect,ensure_icons
+    for repo in repos:
+        repo['stack']=detect(repo)
+    freq=Counter(t for repo in own for t in repo['stack'])
+    languages=[n for n,v in sizes.most_common()]
+    tools=sorted(freq,key=lambda t:(-freq[t],t.lower()))
+    logos=ensure_icons(list(dict.fromkeys(languages+tools)),ROOT)
+    framework={'Laravel','React','Flutter','Vue.js','Express','Next.js','Django','Svelte','Astro','Angular','Tailwind CSS','Nuxt','Bootstrap','FastAPI','Flask','Symfony','Rails','NestJS'}
+    ranked=sorted(tools,key=lambda t:(t not in framework,-freq[t],t.lower()))
+    def logo_list(names):
+        return list(dict.fromkeys(logos[k] for k in names if k in logos))
+    langs=logo_list(languages)
+    deps=logo_list(ranked)
+    dock=list(dict.fromkeys(langs[:6]+deps+langs[6:]))[:12]
+    symbols=list(dict.fromkeys(dock+logo_list(languages[:5])))
     def draw(phone,light):
         W,H=(420,1856) if phone else (960,1160)
         ink,dim,bg,line=('#17181d','#555964','#f5f5f8','#dedee5') if light else ('#fafafe','#b6b8c3','#151519','#2b2b32')
@@ -103,9 +129,8 @@ def render(data, today):
             for j,c in enumerate(colors):
                 add(f'<stop offset="{j/(len(colors)-1):.3f}" stop-color="{c}"/>')
             add('</linearGradient>')
-        dock='PHP Laravel TypeScript JavaScript React TailwindCSS Dart Bash Git GithubActions AWS Cloudflare'.split()
         add('<defs>')
-        for n in dock:
+        for n in symbols:
             raw=(ROOT/'icons'/(n+'.svg')).read_text(encoding='utf8')
             raw=raw[raw.index('<svg'):].split('>',1)[1].split('</svg>')[0]
             import re
@@ -189,8 +214,8 @@ def render(data, today):
         text(w-24,y+39,'By code size',15,dim,400,'end')
         for i,(lang,size) in enumerate(top):
             yy=y+82+i*(43 if phone else 47)
-            n={'Shell':'Bash','Blade':'Laravel'}.get(lang,lang)
-            if n in dock: icon(n,24,yy-20,29)
+            n=logos.get(lang)
+            if n in symbols: icon(n,24,yy-20,29)
             else: text(25,yy+1,'‹/›',21,dim,700)
             text(64,yy+1,lang[:14],17,ink,550)
             box(198,yy-9,103,8,line,4)
@@ -220,6 +245,7 @@ def render(data, today):
         return '\n'.join(a+['</svg>',''])
     images={name:draw(phone,light) for phone,light,name in [(False,False,'dashboard.svg'),(True,False,'mobile.svg'),(False,True,'dashboard-light.svg'),(True,True,'mobile-light.svg')]}
     alt = f'Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. {sum(counts)} contributions in 365 days, {active} active days, current streak {current} days, best {best} days, {prs} public PRs ({merged} merged, {opened} open), {len(repos)} public repos. '
+    alt += 'Tools: '+', '.join(next(k for k in logos if logos[k]==n) for n in dock)+'. '
     alt += ', '.join(f'{k} {v/total:.1%}' for k,v in top)
     lines = [f'<a href="{URL}?tab=overview">','  <picture>',
         '    <source media="(max-width: 620px) and (prefers-color-scheme: light)" srcset="mobile-light.svg">',
@@ -235,13 +261,44 @@ def render(data, today):
         f'- {prs} PR publik · {merged} merged · {opened} open · {prs-merged-opened} closed tanpa merge',
         f'- {len(repos)} repo publik',
         '- '+', '.join(f'{k} {v/total:.1%}' for k,v in top),
-        '', '</details>', '', '<details><summary>Recent projects & pull requests</summary>', '', '### Recent work','', 'Repository | Bahasa utama | Last push (UTC)','--- | --- | ---']
-    for r in [r for r in own if not r['isArchived'] and r['pushedAt']][:3]:
-        lang = (r['primaryLanguage'] or {}).get('name','—')
-        lines.append(f"[{r['name']}]({r['url']}) | {lang} | {r['pushedAt'][:10]}")
-    lines.extend(['','### Latest pull requests',''])
-    for p in data['prs']['nodes'][:3]:
-        lines.append(f"- [{p['repository']['nameWithOwner']}#{p['number']}]({p['url']}) · {p['state'].lower()}")
+        '', '</details>', '',
+        f'<details><summary>Semua bahasa ({len(languages)}) dan teknologi ({len(tools)})</summary>', '',
+        'Bahasa diurutkan berdasarkan ukuran kode. Framework dan alat diurutkan berdasarkan jumlah repo yang memakainya. Bagian atas menampilkan 12 logo pilihan secara otomatis. Inisial biru menandai teknologi tanpa logo di katalog. Data berasal dari repo publik non-fork di luar repo profil.', '',
+        'Bahasa | Ukuran kode | Porsi', '--- | ---: | ---:']
+    def tile(label):
+        import re
+        if label in logos:
+            return f'icons/{logos[label]}.svg'
+        # Neutral monograms distinguish missing marks from brand artwork.
+        code=''.join(re.findall('[A-Z0-9]',label))[:3]
+        if len(code)<2:code=label[:2]
+        code={'Blade':'Bl','Dockerfile':'Df','Laravel Sanctum':'LS','Laravel Sail':'Sa','Recharts':'Rc','React Router':'RR','PHPUnit':'PU','Base UI':'UI','shadcn/ui':'sh','Livewire':'Lw','Puppeteer':'Pp','Objective-C':'OC','PostCSS':'PC'}.get(label,code)
+        file='icons/tag-'+label.encode().hex()+'.svg'
+        svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#242938"/><text x="32" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-size="{24 if len(code)>2 else 29}" font-weight="bold" fill="#b4d7ff">{escape(code)}</text></svg>'
+        (ROOT/file).write_bytes(svg.encode())
+        return file
+    def badge(label):
+        return f'<img src="{tile(label)}" width="24" height="24" alt="{escape(label)}"> {escape(label)}'
+    for name in languages:
+        ratio=sizes[name]/total
+        pct=f'{ratio:.3%}' if ratio>=.00001 else '&lt;0.001%'
+        lines.append(f'{badge(name)} | {sizes[name]:,} B | {pct}')
+    lines.extend(['','Framework, library & tools | Repo publik','--- | ---:'])
+    for t in tools:
+        lines.append(f'{badge(t)} | {freq[t]}')
+    lines.extend(['','Deteksi memakai deklarasi dependensi dan konfigurasi yang dikenali di branch bawaan. Termasuk dev dependencies. Jumlah repo tidak mengukur tingkat keahlian.', '',
+                  '</details>', '', f'<details><summary>Semua repository publik ({len(repos)})</summary>', '',
+                  'Repository | Bahasa dan teknologi | Last push (UTC)', '--- | --- | ---'])
+    for r in repos:
+        label=' · fork' if r['isFork'] else ' · profil' if r['name'].lower()==LOGIN.lower() else ''
+        if r['isArchived']:label+=' · arsip'
+        tech=list(dict.fromkeys([e['node']['name'] for e in r['languages']['edges']]+r['stack']))
+        desc=' · '.join(map(escape,tech)) or '—'
+        lines.append(f"[{r['name']}]({r['url']}){label} | {desc} | {(r['pushedAt'] or '—')[:10]}")
+    lines.extend(['','</details>', '', f'<details><summary>Semua pull request publik ({prs})</summary>', '',
+                  'Pull request | Status', '--- | ---'])
+    for p in data['prs']['nodes']:
+        lines.append(f"[{p['repository']['nameWithOwner']}#{p['number']}]({p['url']}) | {p['state'].lower()}")
     lines.extend(['','</details>'])
     return images,'\n'.join(lines)
 
