@@ -579,31 +579,31 @@
 <text x="64" y="1258" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">PHP</text>
 <rect x="198" y="1248" width="103" height="8" rx="4" fill="#2b2b32" />
 <rect x="198" y="1248" width="103.0" height="8" rx="4" fill="#7289ec" />
-<text x="396" y="1258" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">29.5%</text>
+<text x="396" y="1258" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">29.4%</text>
 <use href="#markTypeScript" x="24" y="1280" width="29" height="29"/>
 <text x="64" y="1301" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">TypeScript</text>
 <rect x="198" y="1291" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1291" width="68.03" height="8" rx="4" fill="#358bff" />
-<text x="396" y="1301" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">19.5%</text>
+<rect x="198" y="1291" width="73.98" height="8" rx="4" fill="#358bff" />
+<text x="396" y="1301" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">21.1%</text>
 <use href="#markJavaScript" x="24" y="1323" width="29" height="29"/>
 <text x="64" y="1344" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">JavaScript</text>
 <rect x="198" y="1334" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1334" width="63.46" height="8" rx="4" fill="#eebd2a" />
-<text x="396" y="1344" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">18.2%</text>
+<rect x="198" y="1334" width="61.36" height="8" rx="4" fill="#eebd2a" />
+<text x="396" y="1344" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">17.5%</text>
 <use href="#markDart" x="24" y="1366" width="29" height="29"/>
 <text x="64" y="1387" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">Dart</text>
 <rect x="198" y="1377" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1377" width="45.56" height="8" rx="4" fill="#20c5b1" />
-<text x="396" y="1387" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">13.1%</text>
+<rect x="198" y="1377" width="44.06" height="8" rx="4" fill="#20c5b1" />
+<text x="396" y="1387" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">12.6%</text>
 <text x="25" y="1430" font-size="21" fill="#b6b8c3" font-weight="700" text-anchor="start" letter-spacing="0">‹/›</text>
 <text x="64" y="1430" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">Blade</text>
 <rect x="198" y="1420" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1420" width="41.56" height="8" rx="4" fill="#fa705c" />
-<text x="396" y="1430" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">11.9%</text>
+<rect x="198" y="1420" width="40.19" height="8" rx="4" fill="#fa705c" />
+<text x="396" y="1430" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">11.5%</text>
 <text x="25" y="1473" font-size="21" fill="#b6b8c3" font-weight="700" text-anchor="start" letter-spacing="0">‹/›</text>
 <text x="64" y="1473" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">Other</text>
 <rect x="198" y="1463" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1463" width="27.5" height="8" rx="4" fill="#96959b" />
+<rect x="198" y="1463" width="27.6" height="8" rx="4" fill="#96959b" />
 <text x="396" y="1473" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">7.9%</text>
 <rect x="0" y="1523" width="420" height="333" rx="26" fill="#151519" />
 <text x="24" y="1560" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Recent projects</text>
