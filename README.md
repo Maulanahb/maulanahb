@@ -6,6 +6,21 @@ I build tools for [web accessibility testing](https://github.com/Maulanahb/blood
 
 [Portfolio ↗](https://www.maulanaportofolio.web.id/) · [Repositories ↗](https://github.com/Maulanahb?tab=repositories) · [Pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3AMaulanahb+is%3Apublic)
 
+<p>
+  <img src="icons/PHP.svg" width="44" height="44" alt="PHP" title="PHP">
+  <img src="icons/Laravel.svg" width="44" height="44" alt="Laravel" title="Laravel">
+  <img src="icons/TypeScript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">
+  <img src="icons/JavaScript.svg" width="44" height="44" alt="JavaScript" title="JavaScript">
+  <img src="icons/React.svg" width="44" height="44" alt="React" title="React">
+  <img src="icons/TailwindCSS.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="icons/Dart.svg" width="44" height="44" alt="Dart" title="Dart">
+  <img src="icons/Bash.svg" width="44" height="44" alt="Bash / Shell" title="Bash / Shell">
+  <img src="icons/Git.svg" width="44" height="44" alt="Git" title="Git">
+  <img src="icons/GithubActions.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions">
+  <img src="icons/AWS.svg" width="44" height="44" alt="AWS" title="AWS">
+  <img src="icons/Cloudflare.svg" width="44" height="44" alt="Cloudflare" title="Cloudflare">
+</p>
+
 <!-- dashboard:start -->
 <a href="https://github.com/Maulanahb?tab=overview">
   <picture>
@@ -41,10 +56,6 @@ Repository | Bahasa utama | Last push (UTC)
 - [Maulanahb/ProjekPertamaBersama#25](https://github.com/Maulanahb/ProjekPertamaBersama/pull/25) · merged
 <!-- dashboard:end -->
 
-### My workbench
-
-- **Full-stack** · Laravel, React, TypeScript, Tailwind CSS
-- **Tools & cloud** · GitHub Actions, Shell, AWS, Cloudflare
-- **Currently exploring** · AI agents, application security, web accessibility
+I’m currently exploring AI agents, application security, and web accessibility.
 
 Kalau lagi jauh dari keyboard, biasanya aku bersepeda atau mendaki.
