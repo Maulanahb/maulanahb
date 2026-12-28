@@ -10,7 +10,7 @@ I build tools for [web accessibility testing](https://github.com/Maulanahb/blood
 <a href="https://github.com/Maulanahb?tab=overview">
   <picture>
     <source media="(max-width: 620px)" srcset="mobile.svg">
-    <img src="dashboard.svg" width="100%" alt="802 contributions in 365 days, 135 active days, current streak 12 days, best 14 days, 74 public PRs (73 merged, 1 open), 19 public repos. PHP 29.5%, TypeScript 19.5%, JavaScript 18.2%, Dart 13.1%, Blade 11.9%, Other 7.9%">
+    <img src="dashboard.svg" width="100%" alt="808 contributions in 365 days, 136 active days, current streak 12 days, best 14 days, 74 public PRs (74 merged, 0 open), 19 public repos. PHP 29.5%, TypeScript 19.5%, JavaScript 18.2%, Dart 13.1%, Blade 11.9%, Other 7.9%">
   </picture>
 </a>
 
@@ -18,9 +18,9 @@ I build tools for [web accessibility testing](https://github.com/Maulanahb/blood
 
 Diperbarui 2026-12-28 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.
 
-- 802 kontribusi dalam 135 hari aktif
+- 808 kontribusi dalam 136 hari aktif
 - Streak saat ini 12 hari · Terpanjang 14 hari
-- 74 PR publik · 73 merged · 1 open · 0 closed tanpa merge
+- 74 PR publik · 74 merged · 0 open · 0 closed tanpa merge
 - 19 repo publik
 - PHP 29.5%, TypeScript 19.5%, JavaScript 18.2%, Dart 13.1%, Blade 11.9%, Other 7.9%
 
@@ -36,7 +36,7 @@ Repository | Bahasa utama | Last push (UTC)
 
 ### Latest pull requests
 
-- [Maulanahb/ProjekPertamaBersama#26](https://github.com/Maulanahb/ProjekPertamaBersama/pull/26) · open
+- [Maulanahb/ProjekPertamaBersama#26](https://github.com/Maulanahb/ProjekPertamaBersama/pull/26) · merged
 - [Maulanahb/bloodhound#1](https://github.com/Maulanahb/bloodhound/pull/1) · merged
 - [Maulanahb/ProjekPertamaBersama#25](https://github.com/Maulanahb/ProjekPertamaBersama/pull/25) · merged
 <!-- dashboard:end -->
