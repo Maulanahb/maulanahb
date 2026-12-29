@@ -122,13 +122,13 @@
 </g>
 <rect x="0" y="316" width="420" height="232" rx="26" fill="#151519" />
 <circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#ff436c" opacity=".15"/>
-<circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="37.26027397260274 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
+<circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="37.534246575342465 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="358" font-size="16" fill="#b6b8c3" font-weight="500" text-anchor="start" letter-spacing="0">Active days</text>
-<text x="203" y="386" font-size="21" fill="#ff436c" font-weight="650" text-anchor="start" letter-spacing="-0.6">136 of 365</text>
+<text x="203" y="386" font-size="21" fill="#ff436c" font-weight="650" text-anchor="start" letter-spacing="-0.6">137 of 365</text>
 <circle cx="104" cy="432" r="56" stroke-width="17" fill="none" stroke="#bbf747" opacity=".15"/>
-<circle cx="104" cy="432" r="56" stroke-width="17" fill="none" stroke="#bbf747" pathLength="100" stroke-dasharray="85.71428571428571 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
+<circle cx="104" cy="432" r="56" stroke-width="17" fill="none" stroke="#bbf747" pathLength="100" stroke-dasharray="92.85714285714286 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="424" font-size="16" fill="#b6b8c3" font-weight="500" text-anchor="start" letter-spacing="0">Current streak</text>
-<text x="203" y="452" font-size="21" fill="#bbf747" font-weight="650" text-anchor="start" letter-spacing="-0.6">12 days · best 14</text>
+<text x="203" y="452" font-size="21" fill="#bbf747" font-weight="650" text-anchor="start" letter-spacing="-0.6">13 days · best 14</text>
 <circle cx="104" cy="432" r="36" stroke-width="17" fill="none" stroke="#52dcff" opacity=".15"/>
 <circle cx="104" cy="432" r="36" stroke-width="17" fill="none" stroke="#52dcff" pathLength="100" stroke-dasharray="100.0 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="490" font-size="16" fill="#b6b8c3" font-weight="500" text-anchor="start" letter-spacing="0">Public PRs merged</text>
@@ -136,7 +136,7 @@
 <rect x="0" y="564" width="420" height="232" rx="26" fill="#151519" />
 <text x="24" y="603" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Contributions</text>
 <text x="396" y="601" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">365 days</text>
-<text x="22" y="670" font-size="62" fill="#fafafe" font-weight="680" text-anchor="start" letter-spacing="-2">811</text>
+<text x="22" y="670" font-size="62" fill="#fafafe" font-weight="680" text-anchor="start" letter-spacing="-2">816</text>
 <rect x="189" y="647.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
 <rect x="196" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
 <rect x="203" y="650.33" width="5" height="21.67" rx="2.5" fill="#368bf6" />
@@ -166,9 +166,9 @@
 <rect x="371" y="645.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
 <rect x="378" y="623.67" width="5" height="48.33" rx="2.5" fill="#368bf6" />
 <rect x="385" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
-<rect x="392" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
+<rect x="392" y="655.67" width="5" height="16.33" rx="2.5" fill="#368bf6" />
 <text x="396" y="695" font-size="14" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">Last 30 days</text>
-<text x="24" y="745" font-size="31" fill="#fafafe" font-weight="630" text-anchor="start" letter-spacing="0">19</text>
+<text x="24" y="745" font-size="31" fill="#fafafe" font-weight="630" text-anchor="start" letter-spacing="0">20</text>
 <text x="24" y="771" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="start" letter-spacing="0">Public repos</text>
 <text x="150" y="745" font-size="31" fill="#fafafe" font-weight="630" text-anchor="start" letter-spacing="0">74</text>
 <text x="150" y="771" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="start" letter-spacing="0">Total PRs</text>
@@ -553,7 +553,7 @@
 <rect x="359" y="1102" width="11.4" height="11.4" rx="3.5" fill="#4099fa" />
 <rect x="359" y="1116" width="11.4" height="11.4" rx="3.5" fill="#8feaff" />
 <rect x="373" y="1032" width="11.4" height="11.4" rx="3.5" fill="#8feaff" />
-<rect x="373" y="1046" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
+<rect x="373" y="1046" width="11.4" height="11.4" rx="3.5" fill="#205fba" />
 <rect x="0" y="1175" width="420" height="332" rx="26" fill="#151519" />
 <text x="24" y="1215" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Languages</text>
 <text x="396" y="1214" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">By code size</text>
@@ -565,12 +565,12 @@
 <use href="#markTypeScript" x="24" y="1280" width="29" height="29"/>
 <text x="64" y="1301" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">TypeScript</text>
 <rect x="198" y="1291" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1291" width="72.32" height="8" rx="4" fill="#358bff" />
+<rect x="198" y="1291" width="72.46" height="8" rx="4" fill="#358bff" />
 <text x="396" y="1301" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">21.1%</text>
 <use href="#markJavaScript" x="24" y="1323" width="29" height="29"/>
 <text x="64" y="1344" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">JavaScript</text>
 <rect x="198" y="1334" width="103" height="8" rx="4" fill="#2b2b32" />
-<rect x="198" y="1334" width="58.86" height="8" rx="4" fill="#eebd2a" />
+<rect x="198" y="1334" width="58.87" height="8" rx="4" fill="#eebd2a" />
 <text x="396" y="1344" font-size="17" fill="#fafafe" font-weight="550" text-anchor="end" letter-spacing="0">17.2%</text>
 <use href="#markDart" x="24" y="1366" width="29" height="29"/>
 <text x="64" y="1387" font-size="17" fill="#fafafe" font-weight="550" text-anchor="start" letter-spacing="0">Dart</text>
@@ -590,14 +590,14 @@
 <rect x="0" y="1523" width="420" height="333" rx="26" fill="#151519" />
 <text x="24" y="1560" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Recent projects</text>
 <path d="M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12" transform="translate(23 1581)" fill="none" stroke="#409bff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1597" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama</text>
+<text x="56" y="1597" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">git-merge-practice</text>
 <text x="396" y="1597" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">29 Dec</text>
 <path d="M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12" transform="translate(23 1618)" fill="none" stroke="#409bff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1634" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">bloodhound</text>
-<text x="396" y="1634" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">27 Dec</text>
+<text x="56" y="1634" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama</text>
+<text x="396" y="1634" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">29 Dec</text>
 <path d="M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12" transform="translate(23 1655)" fill="none" stroke="#409bff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1671" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">cukingman-guard</text>
-<text x="396" y="1671" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">26 Dec</text>
+<text x="56" y="1671" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">bloodhound</text>
+<text x="396" y="1671" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">27 Dec</text>
 <text x="24" y="1721" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Pull requests</text>
 <path d="M5 6 V16 M5 7 Q5 13 15 13 M5 1 a2.5 2.5 0 1 0 .01 0 M5 16 a2.5 2.5 0 1 0 .01 0 M17 10.5 a2.5 2.5 0 1 0 .01 0" transform="translate(23 1742)" fill="none" stroke="#9864ed" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="56" y="1758" font-size="16" fill="#fafafe" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #26</text>
