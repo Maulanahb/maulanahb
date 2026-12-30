@@ -4,7 +4,7 @@
     <source media="(max-width: 620px) and (prefers-color-scheme: light)" srcset="mobile-light.svg">
     <source media="(prefers-color-scheme: light) and (min-width: 621px)" srcset="dashboard-light.svg">
     <source media="(max-width: 620px)" srcset="mobile.svg">
-    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 816 contributions in 365 days, 137 active days, current streak 13 days, best 14 days, 74 public PRs (74 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 30.2%, TypeScript 21.1%, JavaScript 17.0%, Dart 12.2%, Blade 11.8%, Other 7.7%">
+    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 828 contributions in 365 days, 138 active days, current streak 14 days, best 14 days, 79 public PRs (79 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 31.0%, TypeScript 21.1%, JavaScript 16.7%, Dart 12.0%, Blade 11.6%, Other 7.7%">
   </picture>
 </a>
 
@@ -14,11 +14,11 @@
 
 Diperbarui 2026-12-30 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.
 
-- 816 kontribusi dalam 137 hari aktif
-- Streak saat ini 13 hari · Terpanjang 14 hari
-- 74 PR publik · 74 merged · 0 open · 0 closed tanpa merge
+- 828 kontribusi dalam 138 hari aktif
+- Streak saat ini 14 hari · Terpanjang 14 hari
+- 79 PR publik · 79 merged · 0 open · 0 closed tanpa merge
 - 20 repo publik
-- PHP 30.2%, TypeScript 21.1%, JavaScript 17.0%, Dart 12.2%, Blade 11.8%, Other 7.7%
+- PHP 31.0%, TypeScript 21.1%, JavaScript 16.7%, Dart 12.0%, Blade 11.6%, Other 7.7%
 
 </details>
 
@@ -28,21 +28,21 @@ Bahasa diurutkan berdasarkan ukuran kode. Framework dan alat diurutkan berdasark
 
 Bahasa | Ukuran kode | Porsi
 --- | ---: | ---:
-<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,434,051 B | 30.170%
-<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,095,301 B | 21.061%
-<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,503,295 B | 17.033%
-<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 12.227%
-<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,728,301 B | 11.760%
-<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 355,654 B | 2.420%
-<img src="icons/Python.svg" width="24" height="24" alt="Python"> Python | 238,239 B | 1.621%
-<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.537%
-<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 110,790 B | 0.754%
-<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.453%
-<img src="icons/tag-426174636866696c65.svg" width="24" height="24" alt="Batchfile"> Batchfile | 34,313 B | 0.233%
-<img src="icons/HTML.svg" width="24" height="24" alt="HTML"> HTML | 33,202 B | 0.226%
-<img src="icons/CPP.svg" width="24" height="24" alt="C++"> C++ | 24,826 B | 0.169%
-<img src="icons/Rust.svg" width="24" height="24" alt="Rust"> Rust | 22,672 B | 0.154%
-<img src="icons/CMake.svg" width="24" height="24" alt="CMake"> CMake | 19,756 B | 0.134%
+<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,652,903 B | 31.021%
+<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,162,450 B | 21.084%
+<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,497,452 B | 16.651%
+<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 11.980%
+<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,736,862 B | 11.580%
+<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 355,654 B | 2.371%
+<img src="icons/Python.svg" width="24" height="24" alt="Python"> Python | 242,875 B | 1.619%
+<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.506%
+<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 119,810 B | 0.799%
+<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.444%
+<img src="icons/tag-426174636866696c65.svg" width="24" height="24" alt="Batchfile"> Batchfile | 34,313 B | 0.229%
+<img src="icons/HTML.svg" width="24" height="24" alt="HTML"> HTML | 33,202 B | 0.221%
+<img src="icons/CPP.svg" width="24" height="24" alt="C++"> C++ | 24,826 B | 0.166%
+<img src="icons/Rust.svg" width="24" height="24" alt="Rust"> Rust | 22,672 B | 0.151%
+<img src="icons/CMake.svg" width="24" height="24" alt="CMake"> CMake | 19,756 B | 0.132%
 <img src="icons/Swift.svg" width="24" height="24" alt="Swift"> Swift | 2,036 B | 0.014%
 <img src="icons/Docker.svg" width="24" height="24" alt="Dockerfile"> Dockerfile | 1,958 B | 0.013%
 <img src="icons/C.svg" width="24" height="24" alt="C"> C | 1,488 B | 0.010%
@@ -68,7 +68,6 @@ Framework, library & tools | Repo publik
 <img src="icons/tag-476f6f676c652047656e204149.svg" width="24" height="24" alt="Google Gen AI"> Google Gen AI | 2
 <img src="icons/tag-4c61726176656c205361696c.svg" width="24" height="24" alt="Laravel Sail"> Laravel Sail | 2
 <img src="icons/tag-4d6f74696f6e.svg" width="24" height="24" alt="Motion"> Motion | 2
-<img src="icons/tag-506f7374435353.svg" width="24" height="24" alt="PostCSS"> PostCSS | 2
 <img src="icons/ThreeJS.svg" width="24" height="24" alt="Three.js"> Three.js | 2
 <img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 1
 <img src="icons/tag-42617365205549.svg" width="24" height="24" alt="Base UI"> Base UI | 1
@@ -78,6 +77,7 @@ Framework, library & tools | Repo publik
 <img src="icons/tag-4c61726176656c20427265657a65.svg" width="24" height="24" alt="Laravel Breeze"> Laravel Breeze | 1
 <img src="icons/tag-4c61726176656c204475736b.svg" width="24" height="24" alt="Laravel Dusk"> Laravel Dusk | 1
 <img src="icons/tag-4c69766577697265.svg" width="24" height="24" alt="Livewire"> Livewire | 1
+<img src="icons/tag-506f7374435353.svg" width="24" height="24" alt="PostCSS"> PostCSS | 1
 <img src="icons/tag-507570706574656572.svg" width="24" height="24" alt="Puppeteer"> Puppeteer | 1
 <img src="icons/tag-5261646978205549.svg" width="24" height="24" alt="Radix UI"> Radix UI | 1
 <img src="icons/tag-526561637420526f75746572.svg" width="24" height="24" alt="React Router"> React Router | 1
@@ -92,8 +92,8 @@ Deteksi memakai deklarasi dependensi dan konfigurasi yang dikenali di branch baw
 
 Repository | Bahasa dan teknologi | Last push (UTC)
 --- | --- | ---
-[ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP · TypeScript · JavaScript · Blade · Python · Rust · Shell · Batchfile · CSS · Alpine.js · Chart.js · GitHub Actions · Inertia.js · Laravel · Laravel Breeze · Laravel Sanctum · PHPUnit · PostCSS · Radix UI · React · Tailwind CSS · Three.js · Vite | 2026-12-30
-[maulanahb](https://github.com/Maulanahb/maulanahb) · profil | Python | 2026-12-29
+[ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP · TypeScript · JavaScript · Blade · Python · Rust · Shell · CSS · Batchfile · Alpine.js · Chart.js · GitHub Actions · Inertia.js · Laravel · Laravel Breeze · Laravel Sanctum · PHPUnit · Radix UI · React · Tailwind CSS · Three.js · Vite | 2026-12-30
+[maulanahb](https://github.com/Maulanahb/maulanahb) · profil | Python | 2026-12-30
 [git-merge-practice](https://github.com/Maulanahb/git-merge-practice) | — | 2026-12-29
 [bloodhound](https://github.com/Maulanahb/bloodhound) | Shell · PowerShell · JavaScript · Python · GitHub Actions | 2026-12-27
 [cukingman-guard](https://github.com/Maulanahb/cukingman-guard) | Shell · PowerShell · GitHub Actions | 2026-12-26
@@ -115,10 +115,15 @@ Repository | Bahasa dan teknologi | Last push (UTC)
 
 </details>
 
-<details><summary>Semua pull request publik (74)</summary>
+<details><summary>Semua pull request publik (79)</summary>
 
 Pull request | Status
 --- | ---
+[Maulanahb/ProjekPertamaBersama#31](https://github.com/Maulanahb/ProjekPertamaBersama/pull/31) | merged
+[Maulanahb/ProjekPertamaBersama#30](https://github.com/Maulanahb/ProjekPertamaBersama/pull/30) | merged
+[Maulanahb/ProjekPertamaBersama#29](https://github.com/Maulanahb/ProjekPertamaBersama/pull/29) | merged
+[Maulanahb/ProjekPertamaBersama#28](https://github.com/Maulanahb/ProjekPertamaBersama/pull/28) | merged
+[Maulanahb/ProjekPertamaBersama#27](https://github.com/Maulanahb/ProjekPertamaBersama/pull/27) | merged
 [Maulanahb/ProjekPertamaBersama#26](https://github.com/Maulanahb/ProjekPertamaBersama/pull/26) | merged
 [Maulanahb/bloodhound#1](https://github.com/Maulanahb/bloodhound/pull/1) | merged
 [Maulanahb/ProjekPertamaBersama#25](https://github.com/Maulanahb/ProjekPertamaBersama/pull/25) | merged
