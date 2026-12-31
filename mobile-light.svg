@@ -122,62 +122,61 @@
 </g>
 <rect x="0" y="316" width="420" height="232" rx="26" fill="#f5f5f8" />
 <circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#c10c45" opacity=".15"/>
-<circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="37.80821917808219 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
+<circle cx="104" cy="432" r="76" stroke-width="17" fill="none" stroke="#ff436c" pathLength="100" stroke-dasharray="38.082191780821915 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="358" font-size="16" fill="#555964" font-weight="500" text-anchor="start" letter-spacing="0">Active days</text>
-<text x="203" y="386" font-size="21" fill="#c10c45" font-weight="650" text-anchor="start" letter-spacing="-0.6">138 of 365</text>
+<text x="203" y="386" font-size="21" fill="#c10c45" font-weight="650" text-anchor="start" letter-spacing="-0.6">139 of 365</text>
 <circle cx="104" cy="432" r="56" stroke-width="17" fill="none" stroke="#397400" opacity=".15"/>
 <circle cx="104" cy="432" r="56" stroke-width="17" fill="none" stroke="#81c71d" pathLength="100" stroke-dasharray="100.0 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="424" font-size="16" fill="#555964" font-weight="500" text-anchor="start" letter-spacing="0">Current streak</text>
-<text x="203" y="452" font-size="21" fill="#397400" font-weight="650" text-anchor="start" letter-spacing="-0.6">14 days · best 14</text>
+<text x="203" y="452" font-size="21" fill="#397400" font-weight="650" text-anchor="start" letter-spacing="-0.6">15 days · best 15</text>
 <circle cx="104" cy="432" r="36" stroke-width="17" fill="none" stroke="#006bb5" opacity=".15"/>
 <circle cx="104" cy="432" r="36" stroke-width="17" fill="none" stroke="#52dcff" pathLength="100" stroke-dasharray="100.0 100" stroke-linecap="round" transform="rotate(-90 104 432)"/>
 <text x="203" y="490" font-size="16" fill="#555964" font-weight="500" text-anchor="start" letter-spacing="0">Public PRs merged</text>
-<text x="203" y="518" font-size="21" fill="#006bb5" font-weight="650" text-anchor="start" letter-spacing="-0.6">79 of 79</text>
+<text x="203" y="518" font-size="21" fill="#006bb5" font-weight="650" text-anchor="start" letter-spacing="-0.6">82 of 82</text>
 <rect x="0" y="564" width="420" height="232" rx="26" fill="#f5f5f8" />
 <text x="24" y="603" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Contributions</text>
 <text x="396" y="601" font-size="16" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">365 days</text>
-<text x="22" y="670" font-size="62" fill="#17181d" font-weight="680" text-anchor="start" letter-spacing="-2">828</text>
-<rect x="189" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
-<rect x="196" y="650.33" width="5" height="21.67" rx="2.5" fill="#368bf6" />
-<rect x="203" y="629.0" width="5" height="43.0" rx="2.5" fill="#368bf6" />
-<rect x="210" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
+<text x="22" y="670" font-size="62" fill="#17181d" font-weight="680" text-anchor="start" letter-spacing="-2">866</text>
+<rect x="189" y="658.68" width="5" height="13.32" rx="2.5" fill="#368bf6" />
+<rect x="196" y="646.89" width="5" height="25.11" rx="2.5" fill="#368bf6" />
+<rect x="203" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="210" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
 <rect x="217" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
 <rect x="224" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
-<rect x="231" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
-<rect x="238" y="618.33" width="5" height="53.67" rx="2.5" fill="#368bf6" />
-<rect x="245" y="642.33" width="5" height="29.67" rx="2.5" fill="#368bf6" />
-<rect x="252" y="645.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
-<rect x="259" y="658.33" width="5" height="13.67" rx="2.5" fill="#368bf6" />
-<rect x="266" y="626.33" width="5" height="45.67" rx="2.5" fill="#368bf6" />
-<rect x="273" y="613.0" width="5" height="59.0" rx="2.5" fill="#368bf6" />
-<rect x="280" y="650.33" width="5" height="21.67" rx="2.5" fill="#368bf6" />
-<rect x="287" y="645.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
-<rect x="294" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
-<rect x="301" y="639.67" width="5" height="32.33" rx="2.5" fill="#368bf6" />
-<rect x="308" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
-<rect x="315" y="645.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
-<rect x="322" y="634.33" width="5" height="37.67" rx="2.5" fill="#368bf6" />
-<rect x="329" y="634.33" width="5" height="37.67" rx="2.5" fill="#368bf6" />
-<rect x="336" y="618.33" width="5" height="53.67" rx="2.5" fill="#368bf6" />
-<rect x="343" y="647.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
-<rect x="350" y="647.67" width="5" height="24.33" rx="2.5" fill="#368bf6" />
-<rect x="357" y="658.33" width="5" height="13.67" rx="2.5" fill="#368bf6" />
-<rect x="364" y="645.0" width="5" height="27.0" rx="2.5" fill="#368bf6" />
-<rect x="371" y="623.67" width="5" height="48.33" rx="2.5" fill="#368bf6" />
-<rect x="378" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
-<rect x="385" y="655.67" width="5" height="16.33" rx="2.5" fill="#368bf6" />
-<rect x="392" y="637.0" width="5" height="35.0" rx="2.5" fill="#368bf6" />
+<rect x="231" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
+<rect x="238" y="654.26" width="5" height="17.74" rx="2.5" fill="#368bf6" />
+<rect x="245" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="252" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
+<rect x="259" y="645.42" width="5" height="26.58" rx="2.5" fill="#368bf6" />
+<rect x="266" y="638.05" width="5" height="33.95" rx="2.5" fill="#368bf6" />
+<rect x="273" y="658.68" width="5" height="13.32" rx="2.5" fill="#368bf6" />
+<rect x="280" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="287" y="669.0" width="5" height="3.0" rx="2.5" fill="#dedee5" />
+<rect x="294" y="652.79" width="5" height="19.21" rx="2.5" fill="#368bf6" />
+<rect x="301" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="308" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="315" y="649.84" width="5" height="22.16" rx="2.5" fill="#368bf6" />
+<rect x="322" y="649.84" width="5" height="22.16" rx="2.5" fill="#368bf6" />
+<rect x="329" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
+<rect x="336" y="657.21" width="5" height="14.79" rx="2.5" fill="#368bf6" />
+<rect x="343" y="657.21" width="5" height="14.79" rx="2.5" fill="#368bf6" />
+<rect x="350" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
+<rect x="357" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="364" y="643.95" width="5" height="28.05" rx="2.5" fill="#368bf6" />
+<rect x="371" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="378" y="661.63" width="5" height="10.37" rx="2.5" fill="#368bf6" />
+<rect x="385" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="392" y="613.0" width="5" height="59.0" rx="2.5" fill="#368bf6" />
 <text x="396" y="695" font-size="14" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">Last 30 days</text>
 <text x="24" y="745" font-size="31" fill="#17181d" font-weight="630" text-anchor="start" letter-spacing="0">20</text>
 <text x="24" y="771" font-size="16" fill="#555964" font-weight="400" text-anchor="start" letter-spacing="0">Public repos</text>
-<text x="150" y="745" font-size="31" fill="#17181d" font-weight="630" text-anchor="start" letter-spacing="0">79</text>
+<text x="150" y="745" font-size="31" fill="#17181d" font-weight="630" text-anchor="start" letter-spacing="0">82</text>
 <text x="150" y="771" font-size="16" fill="#555964" font-weight="400" text-anchor="start" letter-spacing="0">Total PRs</text>
 <text x="276" y="745" font-size="31" fill="#17181d" font-weight="630" text-anchor="start" letter-spacing="0">0</text>
 <text x="276" y="771" font-size="16" fill="#555964" font-weight="400" text-anchor="start" letter-spacing="0">Open PRs</text>
 <rect x="0" y="812" width="420" height="347" rx="26" fill="#f5f5f8" />
 <text x="24" y="851" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Activity</text>
-<text x="396" y="850" font-size="16" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">30 Dec 2026</text>
-<rect x="23" y="926" width="11.4" height="11.4" rx="3.5" fill="#dde3ec" />
+<text x="396" y="850" font-size="16" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">31 Dec 2026</text>
 <rect x="23" y="940" width="11.4" height="11.4" rx="3.5" fill="#dde3ec" />
 <rect x="23" y="954" width="11.4" height="11.4" rx="3.5" fill="#dde3ec" />
 <rect x="23" y="968" width="11.4" height="11.4" rx="3.5" fill="#dde3ec" />
@@ -554,6 +553,7 @@
 <rect x="373" y="1032" width="11.4" height="11.4" rx="3.5" fill="#00469c" />
 <rect x="373" y="1046" width="11.4" height="11.4" rx="3.5" fill="#65a6ef" />
 <rect x="373" y="1060" width="11.4" height="11.4" rx="3.5" fill="#00469c" />
+<rect x="373" y="1074" width="11.4" height="11.4" rx="3.5" fill="#00469c" />
 <rect x="0" y="1175" width="420" height="332" rx="26" fill="#f5f5f8" />
 <text x="24" y="1215" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Languages</text>
 <text x="396" y="1214" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">By code size</text>
@@ -561,37 +561,37 @@
 <text x="64" y="1258" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">PHP</text>
 <rect x="198" y="1248" width="103" height="8" rx="4" fill="#dedee5" />
 <rect x="198" y="1248" width="103.0" height="8" rx="4" fill="#7289ec" />
-<text x="396" y="1258" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">31.0%</text>
+<text x="396" y="1258" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">31.6%</text>
 <use href="#markTypeScript" x="24" y="1280" width="29" height="29"/>
 <text x="64" y="1301" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">TypeScript</text>
 <rect x="198" y="1291" width="103" height="8" rx="4" fill="#dedee5" />
-<rect x="198" y="1291" width="70.01" height="8" rx="4" fill="#358bff" />
-<text x="396" y="1301" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">21.1%</text>
+<rect x="198" y="1291" width="72.23" height="8" rx="4" fill="#358bff" />
+<text x="396" y="1301" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">22.1%</text>
 <use href="#markJavaScript" x="24" y="1323" width="29" height="29"/>
 <text x="64" y="1344" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">JavaScript</text>
 <rect x="198" y="1334" width="103" height="8" rx="4" fill="#dedee5" />
-<rect x="198" y="1334" width="55.29" height="8" rx="4" fill="#eebd2a" />
-<text x="396" y="1344" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">16.7%</text>
+<rect x="198" y="1334" width="52.43" height="8" rx="4" fill="#eebd2a" />
+<text x="396" y="1344" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">16.1%</text>
 <use href="#markDart" x="24" y="1366" width="29" height="29"/>
 <text x="64" y="1387" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">Dart</text>
 <rect x="198" y="1377" width="103" height="8" rx="4" fill="#dedee5" />
-<rect x="198" y="1377" width="39.78" height="8" rx="4" fill="#20c5b1" />
-<text x="396" y="1387" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">12.0%</text>
+<rect x="198" y="1377" width="37.72" height="8" rx="4" fill="#20c5b1" />
+<text x="396" y="1387" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">11.6%</text>
 <text x="25" y="1430" font-size="21" fill="#555964" font-weight="700" text-anchor="start" letter-spacing="0">‹/›</text>
 <text x="64" y="1430" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">Blade</text>
 <rect x="198" y="1420" width="103" height="8" rx="4" fill="#dedee5" />
-<rect x="198" y="1420" width="38.45" height="8" rx="4" fill="#fa705c" />
-<text x="396" y="1430" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">11.6%</text>
+<rect x="198" y="1420" width="36.54" height="8" rx="4" fill="#fa705c" />
+<text x="396" y="1430" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">11.2%</text>
 <text x="25" y="1473" font-size="21" fill="#555964" font-weight="700" text-anchor="start" letter-spacing="0">‹/›</text>
 <text x="64" y="1473" font-size="17" fill="#17181d" font-weight="550" text-anchor="start" letter-spacing="0">Other</text>
 <rect x="198" y="1463" width="103" height="8" rx="4" fill="#dedee5" />
-<rect x="198" y="1463" width="25.51" height="8" rx="4" fill="#96959b" />
-<text x="396" y="1473" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">7.7%</text>
+<rect x="198" y="1463" width="24.3" height="8" rx="4" fill="#96959b" />
+<text x="396" y="1473" font-size="17" fill="#17181d" font-weight="550" text-anchor="end" letter-spacing="0">7.4%</text>
 <rect x="0" y="1523" width="420" height="333" rx="26" fill="#f5f5f8" />
 <text x="24" y="1560" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Recent projects</text>
 <path d="M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12" transform="translate(23 1581)" fill="none" stroke="#409bff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="56" y="1597" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama</text>
-<text x="396" y="1597" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">30 Dec</text>
+<text x="396" y="1597" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">31 Dec</text>
 <path d="M2 17 V5 Q2 2 5 2 H18 V19 H5 Q2 19 2 16 Q2 13 5 13 H18 M6 6 H12" transform="translate(23 1618)" fill="none" stroke="#409bff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="56" y="1634" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">git-merge-practice</text>
 <text x="396" y="1634" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">29 Dec</text>
@@ -600,12 +600,12 @@
 <text x="396" y="1671" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">27 Dec</text>
 <text x="24" y="1721" font-size="23" fill="#17181d" font-weight="650" text-anchor="start" letter-spacing="-0.7">Pull requests</text>
 <path d="M5 6 V16 M5 7 Q5 13 15 13 M5 1 a2.5 2.5 0 1 0 .01 0 M5 16 a2.5 2.5 0 1 0 .01 0 M17 10.5 a2.5 2.5 0 1 0 .01 0" transform="translate(23 1742)" fill="none" stroke="#9864ed" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1758" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #31</text>
+<text x="56" y="1758" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #34</text>
 <text x="396" y="1758" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">merged</text>
 <path d="M5 6 V16 M5 7 Q5 13 15 13 M5 1 a2.5 2.5 0 1 0 .01 0 M5 16 a2.5 2.5 0 1 0 .01 0 M17 10.5 a2.5 2.5 0 1 0 .01 0" transform="translate(23 1779)" fill="none" stroke="#9864ed" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1795" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #30</text>
+<text x="56" y="1795" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #33</text>
 <text x="396" y="1795" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">merged</text>
 <path d="M5 6 V16 M5 7 Q5 13 15 13 M5 1 a2.5 2.5 0 1 0 .01 0 M5 16 a2.5 2.5 0 1 0 .01 0 M17 10.5 a2.5 2.5 0 1 0 .01 0" transform="translate(23 1816)" fill="none" stroke="#9864ed" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="56" y="1832" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #29</text>
+<text x="56" y="1832" font-size="16" fill="#17181d" font-weight="500" text-anchor="start" letter-spacing="0">ProjekPertamaBersama #32</text>
 <text x="396" y="1832" font-size="15" fill="#555964" font-weight="400" text-anchor="end" letter-spacing="0">merged</text>
 </svg>
