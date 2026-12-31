@@ -4,7 +4,7 @@
     <source media="(max-width: 620px) and (prefers-color-scheme: light)" srcset="mobile-light.svg">
     <source media="(prefers-color-scheme: light) and (min-width: 621px)" srcset="dashboard-light.svg">
     <source media="(max-width: 620px)" srcset="mobile.svg">
-    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 866 contributions in 365 days, 139 active days, current streak 15 days, best 15 days, 82 public PRs (82 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 31.6%, TypeScript 22.1%, JavaScript 16.1%, Dart 11.6%, Blade 11.2%, Other 7.4%">
+    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 866 contributions in 365 days, 139 active days, current streak 15 days, best 15 days, 82 public PRs (82 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 31.6%, TypeScript 22.1%, JavaScript 16.1%, Dart 11.6%, Blade 11.2%, Other 7.5%">
   </picture>
 </a>
 
@@ -18,7 +18,7 @@ Diperbarui 2026-12-31 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR p
 - Streak saat ini 15 hari · Terpanjang 15 hari
 - 82 PR publik · 82 merged · 0 open · 0 closed tanpa merge
 - 20 repo publik
-- PHP 31.6%, TypeScript 22.1%, JavaScript 16.1%, Dart 11.6%, Blade 11.2%, Other 7.4%
+- PHP 31.6%, TypeScript 22.1%, JavaScript 16.1%, Dart 11.6%, Blade 11.2%, Other 7.5%
 
 </details>
 
@@ -28,16 +28,16 @@ Bahasa diurutkan berdasarkan ukuran kode. Framework dan alat diurutkan berdasark
 
 Bahasa | Ukuran kode | Porsi
 --- | ---: | ---:
-<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,906,497 B | 31.574%
-<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,440,515 B | 22.140%
-<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,497,452 B | 16.072%
-<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 11.563%
-<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,740,669 B | 11.202%
-<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 355,920 B | 2.290%
+<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,908,776 B | 31.604%
+<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,430,552 B | 22.087%
+<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,497,452 B | 16.079%
+<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 11.569%
+<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,740,279 B | 11.204%
+<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 355,920 B | 2.292%
 <img src="icons/Python.svg" width="24" height="24" alt="Python"> Python | 247,479 B | 1.593%
-<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.453%
-<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 119,810 B | 0.771%
-<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.428%
+<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.454%
+<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 120,467 B | 0.776%
+<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.429%
 <img src="icons/tag-426174636866696c65.svg" width="24" height="24" alt="Batchfile"> Batchfile | 34,313 B | 0.221%
 <img src="icons/HTML.svg" width="24" height="24" alt="HTML"> HTML | 33,202 B | 0.214%
 <img src="icons/CPP.svg" width="24" height="24" alt="C++"> C++ | 24,826 B | 0.160%
@@ -93,7 +93,7 @@ Deteksi memakai deklarasi dependensi dan konfigurasi yang dikenali di branch baw
 Repository | Bahasa dan teknologi | Last push (UTC)
 --- | --- | ---
 [ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP · TypeScript · JavaScript · Blade · Python · Rust · Shell · CSS · Batchfile · Alpine.js · Chart.js · GitHub Actions · Inertia.js · Laravel · Laravel Breeze · Laravel Sanctum · PHPUnit · Radix UI · React · Tailwind CSS · Three.js · Vite | 2026-12-31
-[maulanahb](https://github.com/Maulanahb/maulanahb) · profil | Python | 2026-12-30
+[maulanahb](https://github.com/Maulanahb/maulanahb) · profil | Python | 2026-12-31
 [git-merge-practice](https://github.com/Maulanahb/git-merge-practice) | — | 2026-12-29
 [bloodhound](https://github.com/Maulanahb/bloodhound) | Shell · PowerShell · JavaScript · Python · GitHub Actions | 2026-12-27
 [cukingman-guard](https://github.com/Maulanahb/cukingman-guard) | Shell · PowerShell · GitHub Actions | 2026-12-26
