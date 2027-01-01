@@ -137,36 +137,36 @@
 <text x="24" y="603" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Contributions</text>
 <text x="396" y="601" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">365 days</text>
 <text x="22" y="670" font-size="62" fill="#fafafe" font-weight="680" text-anchor="start" letter-spacing="-2">866</text>
-<rect x="189" y="658.68" width="5" height="13.32" rx="2.5" fill="#368bf6" />
-<rect x="196" y="646.89" width="5" height="25.11" rx="2.5" fill="#368bf6" />
-<rect x="203" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="189" y="646.89" width="5" height="25.11" rx="2.5" fill="#368bf6" />
+<rect x="196" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="203" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
 <rect x="210" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
 <rect x="217" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
-<rect x="224" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
-<rect x="231" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
-<rect x="238" y="654.26" width="5" height="17.74" rx="2.5" fill="#368bf6" />
-<rect x="245" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
-<rect x="252" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
-<rect x="259" y="645.42" width="5" height="26.58" rx="2.5" fill="#368bf6" />
-<rect x="266" y="638.05" width="5" height="33.95" rx="2.5" fill="#368bf6" />
-<rect x="273" y="658.68" width="5" height="13.32" rx="2.5" fill="#368bf6" />
-<rect x="280" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
-<rect x="287" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
-<rect x="294" y="652.79" width="5" height="19.21" rx="2.5" fill="#368bf6" />
-<rect x="301" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
-<rect x="308" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="224" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
+<rect x="231" y="654.26" width="5" height="17.74" rx="2.5" fill="#368bf6" />
+<rect x="238" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="245" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
+<rect x="252" y="645.42" width="5" height="26.58" rx="2.5" fill="#368bf6" />
+<rect x="259" y="638.05" width="5" height="33.95" rx="2.5" fill="#368bf6" />
+<rect x="266" y="658.68" width="5" height="13.32" rx="2.5" fill="#368bf6" />
+<rect x="273" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="280" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
+<rect x="287" y="652.79" width="5" height="19.21" rx="2.5" fill="#368bf6" />
+<rect x="294" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="301" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="308" y="649.84" width="5" height="22.16" rx="2.5" fill="#368bf6" />
 <rect x="315" y="649.84" width="5" height="22.16" rx="2.5" fill="#368bf6" />
-<rect x="322" y="649.84" width="5" height="22.16" rx="2.5" fill="#368bf6" />
-<rect x="329" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
+<rect x="322" y="641.0" width="5" height="31.0" rx="2.5" fill="#368bf6" />
+<rect x="329" y="657.21" width="5" height="14.79" rx="2.5" fill="#368bf6" />
 <rect x="336" y="657.21" width="5" height="14.79" rx="2.5" fill="#368bf6" />
-<rect x="343" y="657.21" width="5" height="14.79" rx="2.5" fill="#368bf6" />
-<rect x="350" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
-<rect x="357" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
-<rect x="364" y="643.95" width="5" height="28.05" rx="2.5" fill="#368bf6" />
-<rect x="371" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
-<rect x="378" y="661.63" width="5" height="10.37" rx="2.5" fill="#368bf6" />
-<rect x="385" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
-<rect x="392" y="613.0" width="5" height="59.0" rx="2.5" fill="#368bf6" />
+<rect x="343" y="663.11" width="5" height="8.89" rx="2.5" fill="#368bf6" />
+<rect x="350" y="655.74" width="5" height="16.26" rx="2.5" fill="#368bf6" />
+<rect x="357" y="643.95" width="5" height="28.05" rx="2.5" fill="#368bf6" />
+<rect x="364" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="371" y="661.63" width="5" height="10.37" rx="2.5" fill="#368bf6" />
+<rect x="378" y="651.32" width="5" height="20.68" rx="2.5" fill="#368bf6" />
+<rect x="385" y="613.0" width="5" height="59.0" rx="2.5" fill="#368bf6" />
+<rect x="392" y="669.0" width="5" height="3.0" rx="2.5" fill="#2b2b32" />
 <text x="396" y="695" font-size="14" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">Last 30 days</text>
 <text x="24" y="745" font-size="31" fill="#fafafe" font-weight="630" text-anchor="start" letter-spacing="0">20</text>
 <text x="24" y="771" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="start" letter-spacing="0">Public repos</text>
@@ -176,8 +176,7 @@
 <text x="276" y="771" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="start" letter-spacing="0">Open PRs</text>
 <rect x="0" y="812" width="420" height="347" rx="26" fill="#151519" />
 <text x="24" y="851" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Activity</text>
-<text x="396" y="850" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">31 Dec 2026</text>
-<rect x="23" y="940" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
+<text x="396" y="850" font-size="16" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">01 Jan 2027</text>
 <rect x="23" y="954" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
 <rect x="23" y="968" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
 <rect x="23" y="982" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
@@ -554,6 +553,7 @@
 <rect x="373" y="1046" width="11.4" height="11.4" rx="3.5" fill="#205fba" />
 <rect x="373" y="1060" width="11.4" height="11.4" rx="3.5" fill="#8feaff" />
 <rect x="373" y="1074" width="11.4" height="11.4" rx="3.5" fill="#8feaff" />
+<rect x="373" y="1088" width="11.4" height="11.4" rx="3.5" fill="#2a2c35" />
 <rect x="0" y="1175" width="420" height="332" rx="26" fill="#151519" />
 <text x="24" y="1215" font-size="23" fill="#fafafe" font-weight="650" text-anchor="start" letter-spacing="-0.7">Languages</text>
 <text x="396" y="1214" font-size="15" fill="#b6b8c3" font-weight="400" text-anchor="end" letter-spacing="0">By code size</text>
