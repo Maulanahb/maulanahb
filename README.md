@@ -4,7 +4,7 @@
     <source media="(max-width: 620px) and (prefers-color-scheme: light)" srcset="mobile-light.svg">
     <source media="(prefers-color-scheme: light) and (min-width: 621px)" srcset="dashboard-light.svg">
     <source media="(max-width: 620px)" srcset="mobile.svg">
-    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 866 contributions in 365 days, 139 active days, current streak 15 days, best 15 days, 83 public PRs (83 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 31.7%, TypeScript 22.1%, JavaScript 16.0%, Dart 11.5%, Blade 11.2%, Other 7.5%">
+    <img src="dashboard.svg" width="100%" alt="Maulana Ahmad Bukhori · Full-stack developer · Malang, Indonesia. 900 contributions in 365 days, 141 active days, current streak 17 days, best 17 days, 84 public PRs (84 merged, 0 open), 20 public repos. Tools: PHP, TypeScript, JavaScript, Dart, Shell, Python, Tailwind CSS, Laravel, React, Express, Flutter, Astro. PHP 31.9%, TypeScript 22.0%, JavaScript 15.9%, Dart 11.5%, Blade 11.1%, Other 7.5%">
   </picture>
 </a>
 
@@ -12,13 +12,13 @@
 
 <details><summary>Statistik dan metode perhitungan</summary>
 
-Diperbarui 2027-01-01 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.
+Diperbarui 2027-01-02 UTC. Aktivitas dan streak mencakup 365 hari terakhir. PR publik dihitung sejak awal. Bahasa dihitung dari ukuran kode di repo publik milik sendiri, tanpa fork dan repo profil.
 
-- 866 kontribusi dalam 139 hari aktif
-- Streak saat ini 15 hari · Terpanjang 15 hari
-- 83 PR publik · 83 merged · 0 open · 0 closed tanpa merge
+- 900 kontribusi dalam 141 hari aktif
+- Streak saat ini 17 hari · Terpanjang 17 hari
+- 84 PR publik · 84 merged · 0 open · 0 closed tanpa merge
 - 20 repo publik
-- PHP 31.7%, TypeScript 22.1%, JavaScript 16.0%, Dart 11.5%, Blade 11.2%, Other 7.5%
+- PHP 31.9%, TypeScript 22.0%, JavaScript 15.9%, Dart 11.5%, Blade 11.1%, Other 7.5%
 
 </details>
 
@@ -28,21 +28,21 @@ Bahasa diurutkan berdasarkan ukuran kode. Framework dan alat diurutkan berdasark
 
 Bahasa | Ukuran kode | Porsi
 --- | ---: | ---:
-<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,927,930 B | 31.661%
-<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,438,493 B | 22.092%
-<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,497,452 B | 16.046%
-<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 11.545%
-<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,740,195 B | 11.181%
-<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 356,173 B | 2.288%
-<img src="icons/Python.svg" width="24" height="24" alt="Python"> Python | 250,641 B | 1.610%
-<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.451%
-<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 122,440 B | 0.787%
-<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.428%
-<img src="icons/tag-426174636866696c65.svg" width="24" height="24" alt="Batchfile"> Batchfile | 34,313 B | 0.220%
-<img src="icons/HTML.svg" width="24" height="24" alt="HTML"> HTML | 33,202 B | 0.213%
-<img src="icons/CPP.svg" width="24" height="24" alt="C++"> C++ | 24,826 B | 0.160%
-<img src="icons/Rust.svg" width="24" height="24" alt="Rust"> Rust | 22,672 B | 0.146%
-<img src="icons/CMake.svg" width="24" height="24" alt="CMake"> CMake | 19,756 B | 0.127%
+<img src="icons/PHP.svg" width="24" height="24" alt="PHP"> PHP | 4,997,972 B | 31.918%
+<img src="icons/TypeScript.svg" width="24" height="24" alt="TypeScript"> TypeScript | 3,452,638 B | 22.049%
+<img src="icons/JavaScript.svg" width="24" height="24" alt="JavaScript"> JavaScript | 2,497,452 B | 15.949%
+<img src="icons/Dart.svg" width="24" height="24" alt="Dart"> Dart | 1,796,904 B | 11.475%
+<img src="icons/tag-426c616465.svg" width="24" height="24" alt="Blade"> Blade | 1,743,304 B | 11.133%
+<img src="icons/Bash.svg" width="24" height="24" alt="Shell"> Shell | 356,205 B | 2.275%
+<img src="icons/Python.svg" width="24" height="24" alt="Python"> Python | 257,862 B | 1.647%
+<img src="icons/Powershell.svg" width="24" height="24" alt="PowerShell"> PowerShell | 225,839 B | 1.442%
+<img src="icons/CSS.svg" width="24" height="24" alt="CSS"> CSS | 122,440 B | 0.782%
+<img src="icons/Astro.svg" width="24" height="24" alt="Astro"> Astro | 66,578 B | 0.425%
+<img src="icons/tag-426174636866696c65.svg" width="24" height="24" alt="Batchfile"> Batchfile | 34,313 B | 0.219%
+<img src="icons/HTML.svg" width="24" height="24" alt="HTML"> HTML | 33,202 B | 0.212%
+<img src="icons/CPP.svg" width="24" height="24" alt="C++"> C++ | 24,826 B | 0.159%
+<img src="icons/Rust.svg" width="24" height="24" alt="Rust"> Rust | 22,672 B | 0.145%
+<img src="icons/CMake.svg" width="24" height="24" alt="CMake"> CMake | 19,756 B | 0.126%
 <img src="icons/Swift.svg" width="24" height="24" alt="Swift"> Swift | 2,036 B | 0.013%
 <img src="icons/Docker.svg" width="24" height="24" alt="Dockerfile"> Dockerfile | 1,958 B | 0.013%
 <img src="icons/C.svg" width="24" height="24" alt="C"> C | 1,488 B | 0.010%
@@ -92,7 +92,7 @@ Deteksi memakai deklarasi dependensi dan konfigurasi yang dikenali di branch baw
 
 Repository | Bahasa dan teknologi | Last push (UTC)
 --- | --- | ---
-[ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP · TypeScript · JavaScript · Blade · Python · Rust · CSS · Shell · Batchfile · Alpine.js · Chart.js · GitHub Actions · Inertia.js · Laravel · Laravel Breeze · Laravel Sanctum · PHPUnit · Radix UI · React · Tailwind CSS · Three.js · Vite | 2027-01-01
+[ProjekPertamaBersama](https://github.com/Maulanahb/ProjekPertamaBersama) | PHP · TypeScript · JavaScript · Blade · Python · Rust · CSS · Shell · Batchfile · Alpine.js · Chart.js · GitHub Actions · Inertia.js · Laravel · Laravel Breeze · Laravel Sanctum · PHPUnit · Radix UI · React · Tailwind CSS · Three.js · Vite | 2027-01-02
 [maulanahb](https://github.com/Maulanahb/maulanahb) · profil | Python | 2027-01-01
 [git-merge-practice](https://github.com/Maulanahb/git-merge-practice) | — | 2026-12-29
 [bloodhound](https://github.com/Maulanahb/bloodhound) | Shell · PowerShell · JavaScript · Python · GitHub Actions | 2026-12-27
@@ -115,10 +115,11 @@ Repository | Bahasa dan teknologi | Last push (UTC)
 
 </details>
 
-<details><summary>Semua pull request publik (83)</summary>
+<details><summary>Semua pull request publik (84)</summary>
 
 Pull request | Status
 --- | ---
+[Maulanahb/ProjekPertamaBersama#37](https://github.com/Maulanahb/ProjekPertamaBersama/pull/37) | merged
 [Maulanahb/ProjekPertamaBersama#36](https://github.com/Maulanahb/ProjekPertamaBersama/pull/36) | merged
 [Maulanahb/ProjekPertamaBersama#34](https://github.com/Maulanahb/ProjekPertamaBersama/pull/34) | merged
 [Maulanahb/ProjekPertamaBersama#33](https://github.com/Maulanahb/ProjekPertamaBersama/pull/33) | merged
